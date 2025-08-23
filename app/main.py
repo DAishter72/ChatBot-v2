@@ -35,7 +35,7 @@ async def health_check():
 async def chat(request: ChatMessage):
     """Punto de entrada para el chat del agente."""
     config = {
-        "configurable": {"thread_id": 1},
+        "configurable": {"thread_id": 6},
     }
     response = agente.invoke(
         {"messages": [{"role": "user", "content": request.message}]}, config)
